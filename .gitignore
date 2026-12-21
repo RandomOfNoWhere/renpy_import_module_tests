@@ -1,0 +1,4 @@
+.godot/
+results/
+*.uid
+*.import
